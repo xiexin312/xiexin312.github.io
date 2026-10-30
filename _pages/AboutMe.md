@@ -34,6 +34,7 @@ redirect_from:
   - IEEE Transactions on Information Forensics and Security
   - IEEE Wireless Communications Letters
   - IEEE Internet of Things Journal
+  - IEEE Wireless Communications Magazine
 
 - Reviewer for Conferences:
   - IEEE Globecom
