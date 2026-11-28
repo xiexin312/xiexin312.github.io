@@ -44,6 +44,7 @@ redirect_from:
 - Technical Program Committee Member
   - IEEE ICC 2026, 2027
   - IEEE Globecom 2026
+  - IEEE WCNC 2027
 
 
 
