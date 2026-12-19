@@ -40,6 +40,7 @@ redirect_from:
   - IEEE Globecom
   - IEEE ICC
   - IEEE WCSP
+  - IEEE WCNC
 
 - Technical Program Committee Member
   - IEEE ICC 2026, 2027
