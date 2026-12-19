@@ -23,6 +23,7 @@ We are the **Ubiquitous Connectivity and Intelligent Computing (UC&IC) Group**, 
 * Communications for Brain-Computer Interfaces
 
 ## News
+* [2026/11/27] Dr. Xin Xie was invited to serve as IEEE WCNC 2027 IoT TPC member.
 * [2026/09/02] Dr. Xin Xie was invited to serve as IEEE ICC 2027 IoT TPC member.
 * [2026/09/01] Welcome Songling Deng, and Ruirui Liang to our research group as Master's students!
 * [2026/05/12] Dr. Xin Xie was invited to serve as IEEE Globecom 2026 IoTSN TPC member.
